@@ -1,0 +1,14 @@
+class Solution {
+public:
+    string gcdOfStrings(const string& str1, const string& str2) {
+        if (str1.length() == 0 || str2.length() == 0) {
+            return "";
+        }
+        string ret;
+        //loop string
+        //check if the indexed char matches between both strings
+        //if so add to ret
+        //check in front to see if pattern repeats to avoid false negatives
+        // if no matches for next two or whatever to ret nor the other string return nothing.
+    }
+};
